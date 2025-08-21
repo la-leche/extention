@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WG-Review Tool</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 1em;
+      }
+      h2 {
+        margin-top: 1em;
+      }
+      textarea {
+        width: 100%;
+        height: 50px;
+      }
+      input[type="number"] {
+        width: 60px;
+      }
+      button {
+        margin: 0.5em 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1em;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 4px;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>WG-Review Setup</h1>
+
+    <label>Link der Suchseite:</label><br />
+    <textarea id="suchseite"></textarea><br />
+
+    <label>Bezirke (Komma-getrennt):</label><br />
+    <textarea id="bezirke"></textarea><br />
+
+    <label>Beschreibung Keywords (Komma-getrennt):</label><br />
+    <textarea id="beschreibungKeywords"></textarea><br />
+
+    <label>Bad Landlords (Komma-getrennt):</label><br />
+    <textarea id="badLandlords"></textarea><br />
+
+    <label>Minimal Points:</label>
+    <input type="number" id="minimalPoints" /><br />
+
+    <button id="saveSettings">💾 Save Settings</button>
+
+    <h2>Review-Daten</h2>
+    <button id="exportCSV">⬇ Export CSV</button>
+    <button id="refreshTable">🔄 Refresh Table</button>
+    <button id="clearTable">X Clear Table</button>
+
+    <table id="reviewTable">
+      <thead>
+        <tr>
+          <th>Link</th>
+          <th>Punkte</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

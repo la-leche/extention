@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "WG-Gesucht Fetcher",
+    "version": "1.0",
+    "description": "Extrahiert Zimmer-Links aus WG-Gesucht und speichert sie im Local Storage.",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "WG Review Tool"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.wg-gesucht.de/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
